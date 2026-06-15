@@ -1,2 +1,2 @@
 # ML_Revision
-practice codes on different algos
+practice codes on different algorithm
